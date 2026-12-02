@@ -1,6 +1,5 @@
 # 🌐 Mise en place d'un serveur DNS BIND9 – SODECAF
 
-> **BTS SIO – Bloc 2 – B2-ACT3-TP1** · Durée estimée : **4 h**
 >
 > Déploiement d'une infrastructure DNS redondante (**primaire + secondaire**) sous **Debian 13** avec **BIND9** pour le domaine `sodecaf.fr`.
 
